@@ -2,7 +2,7 @@
 
 
 
-\## 📌 Project Overview
+\📌 Project Overview
 
 The \*\*Banking Analytics Dashboard\*\* is an end-to-end financial analytics project designed to analyze customer banking behavior, transaction patterns, debit-credit activity, and key financial KPIs using modern Business Intelligence tools.
 
@@ -18,7 +18,7 @@ The dashboards help in monitoring customer engagement, financial performance, tr
 
 
 
-\# 🚀 Objectives
+\🚀 Objectives
 
 \- Analyze customer transaction behavior
 
@@ -38,9 +38,9 @@ The dashboards help in monitoring customer engagement, financial performance, tr
 
 
 
-\# 📊 Key Dashboard Insights
+\ 📊 Key Dashboard Insights
 
-\### ✔ Customer Banking Analysis
+\ ✔ Customer Banking Analysis
 
 \- Total Customers
 
@@ -52,7 +52,7 @@ The dashboards help in monitoring customer engagement, financial performance, tr
 
 
 
-\### ✔ Debit \& Credit Analytics
+\✔ Debit \& Credit Analytics
 
 \- Credit Transaction Distribution
 
@@ -64,7 +64,7 @@ The dashboards help in monitoring customer engagement, financial performance, tr
 
 
 
-\### ✔ KPI Monitoring
+\ ✔ KPI Monitoring
 
 \- Total Transaction Amount
 
@@ -76,7 +76,7 @@ The dashboards help in monitoring customer engagement, financial performance, tr
 
 
 
-\### ✔ Interactive Visualizations
+\ ✔ Interactive Visualizations
 
 \- Dynamic Filters \& Slicers
 
@@ -92,11 +92,11 @@ The dashboards help in monitoring customer engagement, financial performance, tr
 
 
 
-\# 🛠 Technologies \& Tools Used
+\ 🛠 Technologies \& Tools Used
 
 
 
-\## 🔹 Power BI
+\ 🔹 Power BI
 
 Used for:
 
@@ -114,7 +114,7 @@ Used for:
 
 
 
-\### Power BI Features Used
+\ Power BI Features Used
 
 \- Cards \& KPI Visuals
 
@@ -134,7 +134,7 @@ Used for:
 
 
 
-\## 🔹 Tableau
+\ 🔹 Tableau
 
 Used for:
 
@@ -148,7 +148,7 @@ Used for:
 
 
 
-\### Tableau Features Used
+\Tableau Features Used
 
 \- Worksheets \& Dashboards
 
@@ -166,7 +166,7 @@ Used for:
 
 
 
-\## 🔹 SQL
+\ 🔹 SQL
 
 Used for:
 
@@ -180,7 +180,7 @@ Used for:
 
 
 
-\### SQL Operations Performed
+\ SQL Operations Performed
 
 \- SELECT Queries
 
@@ -200,7 +200,7 @@ Used for:
 
 
 
-\## 🔹 Microsoft Excel
+\ 🔹 Microsoft Excel
 
 Used for:
 
@@ -214,7 +214,7 @@ Used for:
 
 
 
-\### Excel Operations
+\Excel Operations
 
 \- Data Cleaning
 
@@ -230,7 +230,7 @@ Used for:
 
 
 
-\# 📂 Project Structure
+\📂 Project Structure
 
 
 
